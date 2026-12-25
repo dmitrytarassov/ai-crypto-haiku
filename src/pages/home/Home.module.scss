@@ -1,0 +1,136 @@
+.scene {
+  // The beacon is at (1481, 527) on a 1672 by 941 plate.
+  --beacon-x: 88.58%;
+  --beacon-y: 56%;
+  --inset: 13.75%;
+  --drop: 6.3cqh;
+  position: relative;
+  container-type: size;
+  flex: 1;
+  min-height: 25rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  background: #010604 url("../../assets/night-sea.png") var(--beacon-x) var(--beacon-y) / cover no-repeat;
+  overflow: clip;
+
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: repeating-linear-gradient(#0000 0 2px, #001f1017 2px 3px);
+  }
+  &::after {
+    content: "";
+    position: absolute;
+    pointer-events: none;
+    left: var(--beacon-x);
+    top: 70%;
+    width: 4.5%;
+    height: 12%;
+    transform: translate(-50%, -50%);
+    background: repeating-linear-gradient(178deg,#8afdc5a6 0 1px, transparent 1px 5px);
+    mask-image: radial-gradient(ellipse closest-side, #0009, transparent);
+    animation: ripple 4s ease-in-out infinite alternate;
+  }
+}
+.haiku {
+  position: absolute;
+  left: var(--inset);
+  right: calc(100% - var(--beacon-x));
+  top: calc(var(--beacon-y) - var(--drop));
+  // Align the centre of the last of the three lines with the beam.
+  transform: translateY(-83.3333%);
+  font-weight: 400;
+  font-size: clamp(1.4rem, min(2.28vw, 4.2cqh), 4rem);
+  line-height: 1.46;
+  white-space: nowrap;
+  text-shadow: 0 0 .4em #edfce31a;
+}
+.lastLine { display: flex; align-items: center; }
+.light {
+  --half: .86em;
+  position: relative;
+  flex: 1;
+  margin-left: .24em;
+  height: 0;
+  animation: pulse 3.4s ease-in-out infinite;
+
+  &::before, &::after {
+    content: "";
+    position: absolute;
+    top: calc(-1 * var(--half));
+    left: 0;
+  }
+  &::before {
+    width: 100%;
+    height: calc(var(--half) * 2 + var(--drop));
+    clip-path: polygon(0 0, 100% calc(100% - var(--half)), 0 calc(var(--half) * 2));
+    background:
+      repeating-linear-gradient(86deg, #89ffc209 0 1px, transparent 1px 3px),
+      repeating-linear-gradient(#81ecb80c 0 1px, transparent 1px 3px),
+      linear-gradient(90deg, #74ffc561, #42c8862b 25%, #349f7338 65%, #76ffc26e);
+  }
+  &::after {
+    width: .2em;
+    min-width: 3px;
+    height: calc(2 * var(--half));
+    background: #edfff2;
+    box-shadow: 0 0 3px #8affbe, 0 0 .35em #72fbae, 0 0 1.2em .2em #34ff913b;
+  }
+}
+.explore {
+  position: absolute;
+  top: 64%;
+  transform: translateY(-50%);
+  left: var(--inset);
+  min-height: 48px;
+  color: var(--color-link);
+  display: inline-flex;
+  align-items: center;
+  gap: .75em;
+  font-size: clamp(1rem, 1.26vw, 1.8rem);
+  svg:last-child { transition: transform .24s; }
+  &:hover { color: var(--color-active); }
+  &:hover svg:last-child { transform: translateX(.35em); }
+}
+.status {
+  display: flex;
+  align-items: center;
+  gap: .7em;
+  &[data-status="sleeping"] { --indicator: #ff6e6e; }
+  &[data-status="awakening"] { --indicator: #ffdf57; }
+  &[data-status="writing"] { --indicator: #7affc9; }
+
+  &::before {
+    content: "";
+    width: .46em;
+    height: .46em;
+    background: var(--indicator);
+    box-shadow: 0 0 .6em color-mix(in srgb, var(--indicator) 45%, transparent);
+    border-radius: 50%;
+  }
+}
+@keyframes pulse {
+  0%, 15%, 100% { opacity: 1; }
+  52%, 63% { opacity: .06; }
+}
+@keyframes ripple {
+  from { opacity: .1; background-position: 0 0; }
+  to { opacity: .58; background-position: 0 5px; }
+}
+@media (max-aspect-ratio: 4/3) {
+  .scene { --inset: 9%; }
+  .haiku { font-size: 3.45vw; }
+}
+@media (max-width: 760px) {
+  .scene { --inset: 7%; --drop: 9.5cqh; }
+  .haiku { font-size: min(4.5vw, 5cqh); line-height: 1.6; }
+  .explore { top: 65%; }
+}
+@media (max-height: 530px) and (orientation: landscape) {
+  .scene { min-height: 20rem; --drop: 5cqh; }
+  .haiku { font-size: min(3.35vw, 5.3cqh); line-height: 1.35; }
+  .explore { top: 69%; }
+}

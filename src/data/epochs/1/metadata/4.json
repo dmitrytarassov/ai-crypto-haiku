@@ -1,0 +1,22 @@
+{
+  "name": "Crypto Haiku #4",
+  "symbol": "CH",
+  "description": "World Serpent's grace,\nBlockchain secrets intertwined,\nSamurai's heart swayed.",
+  "story": "In a realm where technology and ancient traditions coexisted, a crypto samurai named Takeshi wandered the land. Known for his prowess in both combat and cryptography, he was revered by many. On a fateful day, he encountered a colossal serpent, its scales shimmering like precious gems. The serpent called itself Orochi, the World Serpent, and spoke with a voice that resonated with the wisdom of ages.\n\nTakeshi and the enigmatic Orochi formed an inexplicable bond, sharing tales of digital riches and cryptic codes. As their connection deepened, Takeshi was inspired by the serpent's mysterious nature. One evening, he decided to capture their relationship through the ancient art of haiku. Upon a parchment, he penned Crypto Haiku.\n\nAfter presenting his haiku to Orochi, the two friends parted ways. Takeshi returned to his village, sharing the story of the World Serpent and his haiku with the people. To this day, no one knows if the serpent was real or merely the embodiment of the blockchain's spirit. The tale of Takeshi and Orochi continues to captivate the hearts and minds of all who hear it, leaving them to ponder the mysteries of the world.",
+  "image": "ipfs://QmTdhRGQEYX93JzMpTNDMqG4hr5mvFnhEu2DfGAugHih5r/09931173805774085.png",
+  "attributes": [
+    {
+      "trait_type": "Epoch",
+      "value": "1"
+    },
+    {
+      "trait_type": "Type",
+      "value": "Character"
+    },
+    {
+      "trait_type": "Author",
+      "value": "Ronin"
+    }
+  ],
+  "external_url": "https://crypto-haiku.io/"
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Crypto Haiku #2",
+  "symbol": "CH",
+  "description": "Wise sage ponders deep,\nBlockchain's infinite power,\nEnlightenment found.",
+  "story": "The young QA analyst sat at her desk, sifting through lines of code with a discerning eye. She had always been fascinated by the world of blockchain technology, and had dedicated herself to ensuring that it functioned flawlessly.\n\nAs she tested and retested her code, she found herself pondering the deeper mysteries of blockchain, and the infinite power it held. And so, the words of a haiku came to her, and she wrote them down in her notebook.\n\nShe smiled, feeling that she had captured the essence of the enlightenment she had found in her work. With renewed dedication, she returned to her testing, determined to ensure that blockchain technology continued to function smoothly and efficiently. Though she was unknown to the world at large, the young QA analyst knew that her contributions would help to shape the future of blockchain technology, and she continued to work tirelessly, driven by the knowledge that her work would have a profound impact on the world.\n",
+  "image": "ipfs://QmTdhRGQEYX93JzMpTNDMqG4hr5mvFnhEu2DfGAugHih5r/4091850480515278.png",
+  "attributes": [
+    {
+      "trait_type": "Epoch",
+      "value": "1"
+    },
+    {
+      "trait_type": "Type",
+      "value": "Character"
+    },
+    {
+      "trait_type": "Author",
+      "value": "Ayli"
+    }
+  ],
+  "external_url": "https://crypto-haiku.io/"
+}

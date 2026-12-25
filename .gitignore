@@ -9,3 +9,10 @@ yarn-error.log*
 .pnp.js
 
 .vscode/*
+/dist
+*.tsbuildinfo
+.DS_Store
+.idea/
+.env
+.env.*
+!.env.example

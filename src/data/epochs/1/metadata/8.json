@@ -1,0 +1,18 @@
+{
+  "name": "Crypto Haiku #8",
+  "symbol": "CH",
+  "description": "Respect the blockchains,\nWhere trustless nodes converge fast,\nDecentralized path.",
+  "story": "Mike was a rapper and a crypto enthusiast. He spent his days studying blockchain technology and the potential it had to change the world. One day, while working on his latest album, he wrote a haiku called \"Respect the Blockchains\". The words flowed effortlessly as he reflected on the power of trustless nodes and decentralized paths. The haiku became a hit among his fans and soon went viral. Mike felt proud of the impact he was making on the world, even if it was just in a small way. He continued to use his platform to spread awareness about the importance of blockchain and its potential to revolutionize the music industry. In the end, he knew that his words had the power to inspire change and make a difference in the world.",
+  "image": "ipfs://QmTdhRGQEYX93JzMpTNDMqG4hr5mvFnhEu2DfGAugHih5r/5996316932126973.png",
+  "attributes": [
+    {
+      "trait_type": "Epoch",
+      "value": "1"
+    },
+    {
+      "trait_type": "Type",
+      "value": "Character"
+    }
+  ],
+  "external_url": "https://crypto-haiku.io/"
+}

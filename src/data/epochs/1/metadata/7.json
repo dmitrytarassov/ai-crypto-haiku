@@ -1,0 +1,18 @@
+{
+  "name": "Crypto Haiku #7",
+  "symbol": "CH",
+  "description": "Immutable ledgers,\nBlocks chain in perpetuity,\nHumble node abides.",
+  "story": "John was a cryptographer who spent most of his time working on blockchain technology. He believed that by implementing an immutable ledger, the world would become a more transparent and secure place. One day, while he was working alone in his office, John wrote a haiku.\n\nFor John, this haiku was a reflection of his belief in the power of blockchain technology. He believed that by creating a secure and decentralized network, individuals would be able to take control of their own data and protect their online identities.\n\nOver time, John's haiku became known in the world of blockchain technology as a powerful manifesto. It encouraged developers to create secure and decentralized networks, and it inspired entrepreneurs to create businesses that were built on blockchain.\n\nIn the end, John's haiku became a symbol of the power of decentralization, and it helped to usher in a new era of innovation and progress in the world of technology.",
+  "image": "ipfs://QmTdhRGQEYX93JzMpTNDMqG4hr5mvFnhEu2DfGAugHih5r/4505047199334764.png",
+  "attributes": [
+    {
+      "trait_type": "Epoch",
+      "value": "1"
+    },
+    {
+      "trait_type": "Type",
+      "value": "Character"
+    }
+  ],
+  "external_url": "https://crypto-haiku.io/"
+}

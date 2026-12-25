@@ -1,0 +1,18 @@
+{
+  "name": "Crypto Haiku #14",
+  "symbol": "CH",
+  "description": "Metamask unfolds,\nGateway to blockchain's vast realm,\nEther's fox guards well.",
+  "story": "A cryptocurrency enthusiast, embracing the convenience and security offered by Metamask in managing their digital assets, composes this haiku. They appreciate the ease with which they can interact with various decentralized applications and platforms, all thanks to the vigilant fox guarding their Ether.",
+  "image": "ipfs://QmTdhRGQEYX93JzMpTNDMqG4hr5mvFnhEu2DfGAugHih5r/9630145806743493.png",
+  "attributes": [
+    {
+      "trait_type": "Epoch",
+      "value": "1"
+    },
+    {
+      "trait_type": "Type",
+      "value": "Story"
+    }
+  ],
+  "external_url": "https://crypto-haiku.io/"
+}

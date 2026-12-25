@@ -1,0 +1,18 @@
+{
+  "name": "Crypto Haiku #15",
+  "symbol": "CH",
+  "description": "Ten thousand bitcoins for pizza,\nMan's hunger satiated,\nExpensive toppings.",
+  "story": "One night, John had a dream that he was being eaten by the very pizza he had ordered. He struggled and fought, but the pizza was too strong. It consumed him, and he became a part of it. When he woke up, John was shaking and sweating. The dream felt so real that he couldn't shake off the feeling of terror. He found solace in haiku.",
+  "image": "ipfs://QmTdhRGQEYX93JzMpTNDMqG4hr5mvFnhEu2DfGAugHih5r/005549925849399839.png",
+  "attributes": [
+    {
+      "trait_type": "Epoch",
+      "value": "1"
+    },
+    {
+      "trait_type": "Type",
+      "value": "Story"
+    }
+  ],
+  "external_url": "https://crypto-haiku.io/"
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Crypto Haiku #5",
+  "symbol": "CH",
+  "description": "Worth millions, some say\nInvestment or just a fad?\nCrypto Punks laugh.",
+  "story": "There was a poet, a Crypto Punk,\nwho roamed the virtual world, lost in thought.\nHe saw the Crypto Punks' craze and funk,\nand wondered if their worth would soon be naught.\n\nHe gazed upon the pixels of each face,\nand saw potential for a witty rhyme.\nWith words, he could bring them to a higher place,\nand capture the essence of this strange time.\n\nHe wrote a haiku, simple yet profound,\nabout the value and the joke they played.\nIt echoed through the digital realm around,\nand soon the Crypto Punks were all amazed.\n\nNow his words are worth millions, some say,\na testament to the power of verse.\nInvestment or just a fad, who can say?\nBut the Crypto Punks laugh, for better or worse.",
+  "image": "ipfs://QmTdhRGQEYX93JzMpTNDMqG4hr5mvFnhEu2DfGAugHih5r/8167935033881162.png",
+  "attributes": [
+    {
+      "trait_type": "Epoch",
+      "value": "1"
+    },
+    {
+      "trait_type": "Type",
+      "value": "Character"
+    }
+  ],
+  "external_url": "https://crypto-haiku.io/"
+}

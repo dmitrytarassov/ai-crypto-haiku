@@ -1,0 +1,71 @@
+.shell, .landing {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  isolation: isolate;
+  min-height: 100vh;
+  min-height: 100dvh;
+
+  > main {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    min-width: 0;
+  }
+
+  // The glass catches light along the left and top edges.
+  &::after {
+    content: "";
+    position: fixed;
+    pointer-events: none;
+    z-index: 4;
+    --rim: clamp(7px, 1.2vw, 24px);
+    inset: var(--rim) 0 0 var(--rim);
+    border-radius: clamp(34px, 5vw, 112px) 0 0 0;
+    border: 2px solid transparent;
+    background:
+      repeating-linear-gradient(102deg, #0000 0 2px, #001e15a6 2px 3px),
+      radial-gradient(ellipse 20% 30% at 2% 2%, #baffdf, #50a58169 30%, #1a654640 85%, transparent),
+      linear-gradient(100deg, #4c9b7866, #90fbc466 42%, #21493633);
+    mask: linear-gradient(black 0 0) content-box, linear-gradient(black 0 0);
+    mask-composite: exclude;
+    border-right: 0;
+    border-bottom: 0;
+  }
+}
+.landing > header { position: absolute; inset: 0 0 auto; }
+
+.shell::before {
+  content: "";
+  position: fixed;
+  z-index: -1;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(#0001 22%, #010604e8 55%, #010604 66%, #01060455 100%),
+    url("../assets/night-sea.png") center top / 100% 135% no-repeat;
+  opacity: .66;
+}
+.container {
+  width: min(94%, 68ch);
+  margin: clamp(2rem, 9vh, 7rem) auto;
+  padding: 0 var(--gutter);
+  box-sizing: content-box;
+  max-width: calc(100% - 2 * var(--gutter));
+  overflow-wrap: anywhere;
+  line-height: 1.8;
+}
+.block + .block { margin-top: 2rem; }
+.heading { font-size: 1.65em; color: var(--color-link); font-weight: normal; }
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 var(--gutter) var(--foot);
+  font-size: var(--small);
+  line-height: 1.4;
+  a, button { display: inline-flex; min-height: 44px; align-items: center; }
+}
+@media (max-width: 760px) {
+  .shell::before { background-size: 100% 100%, auto 135%; }
+  .footer { font-size: clamp(.75rem, 3.2vw, .95rem); }
+}

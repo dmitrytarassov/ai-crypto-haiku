@@ -1,0 +1,22 @@
+{
+  "name": "Crypto Haiku #6",
+  "symbol": "CH",
+  "description": "If Elon Musk tweets,\nThen blockchain reacts,\nWe are doomed.",
+  "story": "In the depths of the digital realm,\nA mysterious ruler reigns at the helm,\nWith eyes that see all, he watches and waits,\nAnd chuckles at the world's blockchain fates.\n\nOne day, he sent out a cryptic decree,\n\"If Elon Musk tweets, then watch and see,\nFor the blockchain will quake and shake,\nAnd we'll all be left in its wake.\"\n\nAnd so it came to pass, as he foretold,\nElon's tweets caused the blockchain to fold,\nBut the ruler just laughed and shook his head,\nFor he knew this was just the beginning instead.",
+  "image": "ipfs://QmTdhRGQEYX93JzMpTNDMqG4hr5mvFnhEu2DfGAugHih5r/8639264206271045.png",
+  "attributes": [
+    {
+      "trait_type": "Epoch",
+      "value": "1"
+    },
+    {
+      "trait_type": "Type",
+      "value": "Story"
+    },
+    {
+      "trait_type": "Author",
+      "value": "@sn"
+    }
+  ],
+  "external_url": "https://crypto-haiku.io/"
+}

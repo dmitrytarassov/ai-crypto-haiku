@@ -1,0 +1,22 @@
+{
+  "name": "Crypto Haiku #11",
+  "symbol": "CH",
+  "description": "Ninja's swift blockchain moves,\nHiding in anonymous nodes,\nDecentralized stealth.",
+  "story": "Once an ordinary janitor, Bill never thought he'd be interested in technology. But one day, he stumbled upon the concept of blockchain and was instantly fascinated. He started learning everything he could about it and became an expert in no time.\n\nOne day, Bill decided to write a haiku to express his love for blockchain. However, he didn't want to make it too obvious, so he decided to add an element of stealth to it, creating a haiku that sounded like it was describing a ninja.\n\nAs he finished writing it, he knew it was perfect. The haiku not only reflected his admiration of the technology, but also exemplified the values he strived to live by - be swift, be anonymous, and be decentralized. From that day on, Bill continued to learn and contribute to the blockchain community, always operating with ninja-like precision and agility.",
+  "image": "ipfs://QmTdhRGQEYX93JzMpTNDMqG4hr5mvFnhEu2DfGAugHih5r/2285857133884892.png",
+  "attributes": [
+    {
+      "trait_type": "Epoch",
+      "value": "1"
+    },
+    {
+      "trait_type": "Type",
+      "value": "Character"
+    },
+    {
+      "trait_type": "Author",
+      "value": "Jan Itor"
+    }
+  ],
+  "external_url": "https://crypto-haiku.io/"
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Crypto Haiku #3",
+  "symbol": "CH",
+  "description": "Blockchain's power,\nSamurai demon wields his sword,\nNew age of trust born.",
+  "story": "In a land where ancient customs and modern technology coexisted, a formidable one samurai earned the moniker \"The Zero\" for his fearsome prowess and rumored pact with a demonic entity. As his legend grew, he became obsessed with a powerful technology called blockchain, believing it held the key to enhancing his already formidable might.\n\nZero spent years studying the intricate principles of blockchain, eventually discovering its potential for revolutionizing commerce, communication, and governance. In time, his understanding of the technology deepened, and he began to see it as a tool for change rather than a weapon for conquest. As Zero continued to explore blockchain's potential, he found himself questioning the dark path he had chosen, realizing that the power to transform society lay not in the shadows but in the light of innovation and cooperation.\n\nDespite his fearsome reputation, the Demon Samurai embarked on a new journey, using his mastery of blockchain to foster unity and progress among the people. With each step, Zero sought to make amends for his past, transforming the legend of the Demon Samurai into a story of redemption and the power of technology to change the world.",
+  "image": "ipfs://QmTdhRGQEYX93JzMpTNDMqG4hr5mvFnhEu2DfGAugHih5r/29743416634649056.png",
+  "attributes": [
+    {
+      "trait_type": "Epoch",
+      "value": "1"
+    },
+    {
+      "trait_type": "Type",
+      "value": "Story"
+    },
+    {
+      "trait_type": "Author",
+      "value": "Ronin"
+    }
+  ],
+  "external_url": "https://crypto-haiku.io/"
+}

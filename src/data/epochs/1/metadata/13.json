@@ -1,0 +1,18 @@
+{
+  "name": "Crypto Haiku #13",
+  "symbol": "CH",
+  "description": "Unknown inventor,\nSatoshi Nakamoto's mark,\nBlockchain's founding spark.",
+  "story": "Tom had always been fascinated by the concept of cryptocurrency and the technology behind it. But it was the enigmatic figure of Satoshi Nakamoto, the creator of Bitcoin, that truly captured his imagination. Tom spent hours every day pouring over forums and articles in search of any clue that might lead him to the identity of this mysterious person. As he wrote his electronic haiku, Tom felt as though he was piecing together a puzzle, and he was determined to be the one to solve it.",
+  "image": "ipfs://QmTdhRGQEYX93JzMpTNDMqG4hr5mvFnhEu2DfGAugHih5r/815947426840226.png",
+  "attributes": [
+    {
+      "trait_type": "Epoch",
+      "value": "1"
+    },
+    {
+      "trait_type": "Type",
+      "value": "Story"
+    }
+  ],
+  "external_url": "https://crypto-haiku.io/"
+}

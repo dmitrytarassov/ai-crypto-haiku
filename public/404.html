@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Crypto Haiku · 404</title>
+    <script>
+      // Preserve direct links from the previous site, including project subpaths.
+      const legacy = location.pathname.match(/^(.*?)\/(epochs(?:\/[1-9]\d*)?|about|my|mint)\/?$/);
+      if (legacy) {
+        const home = new URL(location.href);
+        home.pathname = legacy[1] + "/";
+        home.hash = "/" + legacy[2];
+        location.replace(home.href);
+      }
+    </script>
+    <style>body{background:#101010;color:#fff;font:1rem/1.6 monospace;padding:10vw}</style>
+  </head>
+  <body><h1>404</h1><p>The page does not exist.</p></body>
+</html>

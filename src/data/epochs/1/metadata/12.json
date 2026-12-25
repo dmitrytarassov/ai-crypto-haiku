@@ -1,0 +1,22 @@
+{
+  "name": "Crypto Haiku #12",
+  "symbol": "CH",
+  "description": "Art's essence captured,\nOwnership redefined, sold,\nNFTs rise bold.",
+  "story": "An artist, exploring the potential of blockchain technology and NFTs to redefine the concept of art ownership, composes this haiku. They experience a newfound sense of control and financial opportunity as their creative works gain digital value and unique provenance.",
+  "image": "ipfs://QmTdhRGQEYX93JzMpTNDMqG4hr5mvFnhEu2DfGAugHih5r/9633980908597306.png",
+  "attributes": [
+    {
+      "trait_type": "Epoch",
+      "value": "1"
+    },
+    {
+      "trait_type": "Type",
+      "value": "Story"
+    },
+    {
+      "trait_type": "Author",
+      "value": "Ayli"
+    }
+  ],
+  "external_url": "https://crypto-haiku.io/"
+}

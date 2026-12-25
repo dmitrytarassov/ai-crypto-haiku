@@ -1,0 +1,6 @@
+.button {
+  color: var(--color-link);
+  min-height: 44px;
+  &:hover { color: var(--color-active); }
+  &:disabled { cursor: progress; opacity: .65; }
+}

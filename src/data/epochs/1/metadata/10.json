@@ -1,0 +1,18 @@
+{
+  "name": "Crypto Haiku #10",
+  "symbol": "CH",
+  "description": "Cryptocurrencies surge,\nMoney's future redefined,\nDigital realms merge.",
+  "story": "This haiku is penned by a former skeptic of digital currencies, who has now embraced the revolutionizing power of cryptocurrencies. The lines depict their realization of the drastic shift from physical to digital realms, where the concept of money is forever changed.",
+  "image": "ipfs://QmTdhRGQEYX93JzMpTNDMqG4hr5mvFnhEu2DfGAugHih5r/1348785546992053.png",
+  "attributes": [
+    {
+      "trait_type": "Epoch",
+      "value": "1"
+    },
+    {
+      "trait_type": "Type",
+      "value": "Story"
+    }
+  ],
+  "external_url": "https://crypto-haiku.io/"
+}

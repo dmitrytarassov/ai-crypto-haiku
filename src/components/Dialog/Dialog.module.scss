@@ -1,0 +1,31 @@
+.dialog {
+  margin: auto;
+  padding: 0;
+  width: min(92vw, 82ch);
+  max-width: 100%;
+  max-height: 90dvh;
+  background: #020b09;
+  color: var(--color-text);
+  border: 1px solid var(--line);
+  scrollbar-color: var(--line) transparent;
+  overscroll-behavior: contain;
+  &::backdrop {
+    background: #000c;
+    backdrop-filter: blur(7px);
+  }
+}
+.content {
+  position: relative;
+  padding: 0 clamp(1.2rem, 4vw, 3rem) 2rem;
+}
+.close {
+  position: sticky;
+  display: block;
+  top: 0;
+  margin: 0 -1rem -1.6rem auto;
+  width: 44px;
+  height: 44px;
+  background: #020b09f5;
+  color: var(--color-link);
+  font-size: 1.6rem;
+}
